@@ -1,0 +1,15 @@
+# Preamble
+
+Download original PDF
+
+### Co-operative Federation Loans Ordinance
+
+LAWS OF THE GILBERT ISLANDS REVISED EDITION 1977
+
+CHAPTER 13
+
+CO-OPERATIVE FEDERATION LOANS
+
+ARRANGEMENT OF SECTIONS
+
+Section
