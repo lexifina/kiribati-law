@@ -1,0 +1,20 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+CLOSED DISTRICTS ACT 1990
+(No. 2 of 1990)
+
+I assent,
+
+Beretitenti
+17/7/1990
+
+AN ACT TO RE-ENACT WITH MINOR AMENDMENTS THE EXISTING PROVISIONS RELATING TO THE DECLARATION OF CLOSED DISTRICTS: AND FOR CONNECTED PURPOSES.
+
+Commencement:
+1990
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title
