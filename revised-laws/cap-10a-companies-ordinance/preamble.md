@@ -1,0 +1,19 @@
+# Preamble
+
+Download original PDF
+
+### Companies Ordinance
+
+LAWS OF THE REPUBLIC OF KIRIBATI
+
+REVISED EDITION 1998
+
+CHAPTER 10A
+
+COMPANIES (Incorporating amendments up to 1 September 1998)
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I PRELIMINARY AND OFFICIAL ADMINISTRATION
