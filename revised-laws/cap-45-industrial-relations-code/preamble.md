@@ -1,0 +1,15 @@
+# Preamble
+
+### Industrial Relations Code
+
+(Repealed by the Industrial Relations Code 1998 )
+
+LAWS OF THE GILBERT ISLANDS REVISED EDITION 1977
+
+CHAPTER 45
+
+INDUSTRIAL RELATIONS CODE
+
+ARRANGEMENT OF SECTIONS
+
+PART I PRELIMINARY
