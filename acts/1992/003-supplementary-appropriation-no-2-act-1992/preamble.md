@@ -1,0 +1,21 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+(No. 3 of 1992)
+
+I assent,
+
+(Sgd: T. Teannaki)
+Beretitenti
+
+14/10/1992
+
+AN ACT TO AUTHORISE SUPPLEMENTARY APPROPRIATION OF MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31 DECEMBER 1992
+
+Commencement:
+14/10/1992
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title
