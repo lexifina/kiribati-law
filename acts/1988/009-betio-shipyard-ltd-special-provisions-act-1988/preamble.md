@@ -1,0 +1,24 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+(No. 9 of 1988)
+
+I assent,
+
+I. Tabai
+
+Beretitenti
+
+9/9/88
+
+AN ACT TO PROVIDE FOR THE TRANSFER OF THE ASSETS AND
+LIABILITIES OF SHIPYARD DIVISION OF
+MINISTRY OF TRANSPORT AND COMMUNICATIONS TO
+BETIO SHIPYARD LTD AND FOR CONNECTED PURPOSES
+
+Commencement:
+1988
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title
