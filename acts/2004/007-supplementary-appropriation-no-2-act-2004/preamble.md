@@ -1,0 +1,20 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+SUPPLEMENTARY APPROPRIATION (NO.2) ACT 2004
+(No. 7 of 2004)
+
+I assent,
+
+Beretitenti
+28/12/2004
+
+AN ACT TO AUTHORISE APPROPRIATION OF MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31 DECEMBER 2004
+
+Commencement:
+2004
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title and commencement
