@@ -1,0 +1,19 @@
+# Preamble
+
+Download original PDF
+
+### Elections Ordinance
+
+LAWS OF KIRIBATI REVISED EDITION 1979
+
+CHAPTER 29B
+
+ELECTIONS
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I
+
+PRELIMINARY
