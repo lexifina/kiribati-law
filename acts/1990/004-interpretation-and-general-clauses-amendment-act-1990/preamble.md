@@ -1,0 +1,20 @@
+# Preamble
+
+THE REPUBLIC OF KIRIBATI
+
+INTERPRETATION AND GENERAL CLAUSES (AMENDMENT) ACT 1990
+
+(No. 4 of 1990)
+
+I assent
+
+Beretitenti
+31/5/1990
+
+AN ACT TO AMEND THE INTERPRETATION AND GENERAL CLAUSES ORDINANCE (CAP. 46); AND FOR CONNECTED PURPOSES
+
+Commencement: 1990
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title.
