@@ -1,0 +1,19 @@
+# Preamble
+
+Download original PDF
+
+### Income Tax Ordinance
+
+[1980 Consolidation]
+
+LAWS OF THE GILBERT ISLANDS REVISED EDITION 1977
+
+CHAPTER 44
+
+INCOME TAX
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I PRELIMINARY
