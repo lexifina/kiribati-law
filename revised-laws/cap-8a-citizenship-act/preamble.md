@@ -1,0 +1,19 @@
+# Preamble
+
+Download original PDF
+
+### Citizenship Act
+
+LAWS OF KIRIBATI REVISED EDITION 1979
+
+CHAPTER 8A
+
+CITIZENSHIP
+
+ARRANGEMENT BY SECTIONS
+
+Section
+
+PART I
+
+PRELIMINARY
