@@ -1,0 +1,19 @@
+# Preamble
+
+Download original PDF
+
+### Education Ordinance
+
+LAWS OF THE GILBERT ISLANDS REVISED EDITION 1977
+
+CHAPTER 29
+
+EDUCATION
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I
+
+PRELIMINARY
