@@ -1,0 +1,19 @@
+# Preamble
+
+Download original PDF
+
+### Arms and Ammunition Ordinance
+
+LAWS OF THE GILBERT ISLANDS REVISED EDITION 1977
+
+CHAPTER 3
+
+ARMS AND AMMUNITION
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I
+
+PRELIMINARY
