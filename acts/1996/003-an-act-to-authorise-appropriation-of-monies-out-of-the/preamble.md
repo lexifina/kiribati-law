@@ -1,0 +1,15 @@
+# Preamble
+
+1
+REPUBLIC OF KIRIBATI
+(No. 3 of 1995)
+I assent,
+Beretitenti
+Assented: 1995
+AN ACT TO AUTHORISE APPROPRIATION OF MONIES OUT OF THE 
+CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE 
+SERVICE OF THE YEAR ENDING 31 DECEMBER 1995
+Commencement:
+1995
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+Short title
