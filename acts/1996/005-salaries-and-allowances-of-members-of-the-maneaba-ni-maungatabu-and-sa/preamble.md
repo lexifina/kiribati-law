@@ -1,0 +1,21 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+(No. 5 of 1996)
+
+SALARIES AND ALLOWANCES OF MEMBERS OF THE MANEABA NI MAUNGATABU AND SALARIES TRIBUNAL (AMENDMENT) ACT 1996
+
+I assent,
+
+(Sgd: T. Tito)
+Beretitenti
+08/01/96
+
+AN ACT TO AMEND THE SALARIES AND ALLOWANCES OF MEMBERS OF THE MANEABA NI MAUNGATABU AND SALARIES TRIBUNAL ACT (CAP. 92A)
+
+Commencement
+1996
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title and commencement
