@@ -1,0 +1,22 @@
+# Preamble
+
+THE REPUBLIC OF KIRIBATI
+_________
+
+I assent
+
+_________
+Beretitenti
+29/12/1997
+
+SALARIES AND ALLOWANCES OF MEMBERS OF MANEABA NI MAUNGATABU AND SALARIES TRIBUNAL (AMENDMENT ACT 1997
+No. 12 of 1997
+
+Commencement:
+1997
+
+AN ACT TO AMEND THE SALARIES AND ALLOWANCES OF MEMBERS OF MANEABA NI MAUNGATABU AND SALARIES TRIBUNAL ACT (Revised Edition 1996)
+
+Made by the Maneaba ni Ma.ungatabu and assented to by the Beretitenti.
+
+Short Title
