@@ -1,0 +1,21 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+(No. 2 of 1993)
+
+I assent,
+
+Teatao Teannaki
+Beretitenti
+
+16/06/1993
+
+AN ACT TO ENABLE CONTINUED EFFECT TO BE GIVEN TO THE GENEVA CONVENTIONS RELATING TO THE WOUNDED, PRISONERS OF WAR AND CIVILIANS IN TIME OF WAR, DONE ON 12TH AUGUST 1949; AND FOR CONNECTED PURPOSES
+
+Commencement:
+1993
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title
