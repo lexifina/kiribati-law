@@ -1,0 +1,19 @@
+# Preamble
+
+Download original PDF
+
+### Exhibition of Films Ordinance
+
+Commencement: 4th December 1978
+
+LAWS OF KIRIBATI REVISED EDITION 1979
+
+CHAPTER 31A
+
+EXHIBITION OF FILMS
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I PRELIMINARY AND LICENSING OF EXHIBITORS
