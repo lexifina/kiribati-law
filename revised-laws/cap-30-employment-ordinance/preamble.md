@@ -1,0 +1,17 @@
+# Preamble
+
+### Employment Ordinance
+
+Commencement: 22nd April 1966
+
+LAWS OF THE GILBERT ISLANDS REVISED EDITION 1977
+
+CHAPTER 30
+
+EMPLOYMENT
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I PRELIMINARY
