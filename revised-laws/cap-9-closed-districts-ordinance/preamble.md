@@ -1,0 +1,15 @@
+# Preamble
+
+Download original PDF
+
+### Closed Districts Ordinance
+
+LAWS OF THE GILBERT ISLANDS REVISED EDITION 1977
+
+CHAPTER 9
+
+CLOSED DISTRICTS
+
+ARRANGEMENT OF SECTIONS
+
+Section
