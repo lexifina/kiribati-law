@@ -1,0 +1,19 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+(No. 8 of 1985)
+
+I assent,
+
+(President I. Tabai)
+Beretitenti
+
+10/9/1985
+
+AN ACT TO AUTHORISE SUPPLEMENTARY APPROPRIATION OF MONIES OUT FO THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31ST DECEMBER 1985
+
+Commencement: 10/9/1985
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short Title
