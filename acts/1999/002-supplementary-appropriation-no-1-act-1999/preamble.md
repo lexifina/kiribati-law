@@ -1,0 +1,20 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+(No. 2 of 1999)
+
+I assent,
+
+(Sgd: T. Tito)
+Beretitenti
+02/03/1999
+
+AN ACT TO AUTHORISE SUPPLEMENTARY APPROPRIATION OF MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31 DECEMBER 1998
+
+Commencement:
+1999
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title
