@@ -1,0 +1,19 @@
+# Preamble
+
+Download original PDF
+
+### Immigration Ordinance
+
+LAWS OF KIRIBATI REVISED EDITION 1980
+
+CHAPTER 41
+
+IMMIGRATION ORDINANCE
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I
+
+PRELIMINARY
