@@ -1,0 +1,24 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+(No. 6 of 1988)
+
+I assent,
+
+I. Tabai
+
+Beretitenti
+
+9/6/1988
+
+AN ACT TO PROVIDE FOR THE CONDUCT AND CONTROL OF
+LOTTERIES, GAMES OF CHANCE, PRIZE COMPETITIONS
+AND CERTAIN OTHER FORMS OF GAMBLING AND TO REPEAL
+THE GAMING AND LOTTERIES ORDINANCE AND FOR
+CONNECTED PURPOSES
+
+Commencement: 09/06/1988
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title and commencement
