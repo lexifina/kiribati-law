@@ -1,0 +1,20 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+(No. 5 of 1997)
+
+I assent,
+
+(Sgd: T. Tito)
+Beretitenti
+04/07/1997
+
+AN ACT TO AUTHORISE SUPPLEMENTARY APPROPRIATION OF MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31 DECEMBER 1997
+
+Commencement:
+1997
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title
