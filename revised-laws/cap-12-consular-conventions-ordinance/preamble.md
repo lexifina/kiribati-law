@@ -1,0 +1,15 @@
+# Preamble
+
+Download original PDF
+
+### Consular (Conventions) Ordinance
+
+LAWS OF THE GILBERT ISLANDS REVISED EDITION 1977
+
+CHAPTER 12
+
+CONSULAR (CONVENTIONS)
+
+ARRANGEMENT OF SECTIONS
+
+Section
