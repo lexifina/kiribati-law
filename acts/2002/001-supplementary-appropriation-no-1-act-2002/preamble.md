@@ -1,0 +1,20 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+(No. 1 of 2002)
+
+I assent
+
+(Signed): Teburoro Tito
+Beretitenti
+29/05/2002
+
+AN ACT TO AUTHORISE SUPPLEMENTARY APPROPRIATION OF MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31 DECEMBER 2002
+
+Commencement:
+2002
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short Title
