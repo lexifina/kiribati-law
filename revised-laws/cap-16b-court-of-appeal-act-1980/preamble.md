@@ -1,0 +1,17 @@
+# Preamble
+
+Download original PDF
+
+### Court of Appeal Act 1980
+
+LAWS OF KIRIBATI REVISED EDITION 1980
+
+CHAPTER 16B
+
+COURT OF APPEAL
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I PRELIMINARY
