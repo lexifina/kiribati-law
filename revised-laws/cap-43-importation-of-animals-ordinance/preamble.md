@@ -1,0 +1,19 @@
+# Preamble
+
+Download original PDF
+
+### Importation of Animals Ordinance
+
+LAWS OF THE GILBERT ISLANDS REVISED EDITION 1977
+
+CHAPTER 43
+
+IMPORTATION OF ANIMALS
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I
+
+PRELIMINARY
