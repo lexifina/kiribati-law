@@ -1,0 +1,19 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+(No. 4 of 1987)
+
+I assent,
+
+I. Tabai
+Beretitenti
+
+22/12/1987
+
+AN ACT TO AUTHORISE SUPPLEMENTARY APPROPRIATION OF MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31ST DECEMBER 1987
+
+Commencement: 22/12/1987
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title
