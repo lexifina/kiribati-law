@@ -1,0 +1,15 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+(No. 11 of 1997)
+
+I assent,
+
+(Signed) (Sgd: T. Tito)
+Beretitenti
+29/12/1997
+
+AN ACT TO PROVIDE FOR THE MANUFACTURE AND DISTILLATION OF LIQUOR AND FOR CONNECTED PURPOSES
+
+Short title
