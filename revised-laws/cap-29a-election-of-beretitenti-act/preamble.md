@@ -1,0 +1,17 @@
+# Preamble
+
+Download original PDF
+
+### Election of Beretitenti Act
+
+LAWS OF KIRIBATI REVISED EDITION 1980
+
+CHAPTER 29A
+
+ELECTION OF BERETITENTI
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I PRELIMINARY
