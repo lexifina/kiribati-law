@@ -1,0 +1,18 @@
+# Preamble
+
+THE REPUBLIC OF KIRIBATI
+(No. 3 of 1997)
+
+I assent,
+
+(Sgd: T. Tito)
+Beretitenti
+04/7/1997
+
+AN ACT TO PROVIDE FOR THE PRIVILEGES AND IMMUNITIES OF THE BERETITENTI AS THE HEAD OF STATE AND THE HEAD OF GOVERNMENT FROM ANY CIVIL PROCEEDINGS OF ANY KIND WHATSOEVER
+
+Commencement:
+
+Made by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short Title
