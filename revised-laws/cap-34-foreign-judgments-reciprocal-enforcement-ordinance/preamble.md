@@ -1,0 +1,17 @@
+# Preamble
+
+Download original PDF
+
+### Foreign Judgments (Reciprocal Enforcement) Ordinance
+
+LAWS OF THE GILBERT ISLANDS REVISED EDITION 1977
+
+CHAPTER 34
+
+FOREIGN JUDGMENTS (RECIPROCAL ENFORCEMENT)
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I PRELIMINARY
