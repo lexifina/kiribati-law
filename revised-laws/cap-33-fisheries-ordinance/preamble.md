@@ -1,0 +1,17 @@
+# Preamble
+
+Download original PDF
+
+### Fisheries Ordinance
+
+LAWS OF THE REPUBLIC OF KIRIBATI REVISED EDITION 1979
+
+CHAPTER 33
+
+FISHERIES
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I GENERAL
