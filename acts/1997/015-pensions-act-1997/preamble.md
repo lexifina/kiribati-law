@@ -1,0 +1,22 @@
+# Preamble
+
+THE REPUBLIC OF KIRIBATI
+
+(No. 15 of 1997)
+
+I assent,
+
+(Sgd: T. Tito)
+
+Beretitenti
+
+29/12/1997
+
+AN ACT TO PROVIDE FOR THE CONTINUATION OF PAYMENT OF PENSION, GRATUITY OR OTHER ALLOWANCE PAYABLE UNDER THE PENSIONS ORDINANCE AND REPEAL OF THE SAME PENSIONS ORDINANCE; AND FOR CONNECTED PURPOSES
+
+Commencement:
+1997
+
+Made by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short Title
