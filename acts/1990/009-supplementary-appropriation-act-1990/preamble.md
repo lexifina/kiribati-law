@@ -1,0 +1,22 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+(No. 9 of 1990)
+
+I assent,
+
+(Sgd: I.T. Tabai)
+
+Beretitenti
+
+26/12/1990
+
+AN ACT TO AUTHORISE SUPPLEMENTARY APPROPRIATION OF MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31 DECEMBER 1990
+
+Commencement:
+1990
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title
