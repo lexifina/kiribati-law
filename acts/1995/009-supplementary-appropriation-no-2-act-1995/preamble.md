@@ -1,0 +1,23 @@
+# Preamble
+
+THE REPUBLIC OF KIRIBATI
+(No. 9 of 1995)
+
+I assent,
+
+T. Tito
+
+Beretitenti.
+24/8/1995
+
+AN ACT TO AUTHORIZE SUPPLEMENTARY APPROPRIATION OF
+MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT
+EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31
+DECEMBER 1995
+
+Commencement:
+1995
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short Title
