@@ -1,0 +1,20 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+APPROPRIATION ACT
+(No. 13 of 2004)
+
+I assent,
+
+Beretitenti
+28/12/2004
+
+AN ACT TO AUTHORISE APPROPRIATION OF MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31 DECEMBER 2005
+
+Commencement:
+2005
+
+MADE by the Maneaba ni Maungatabu and assented to by Te Beretitenti.
+
+Short title and commencement
