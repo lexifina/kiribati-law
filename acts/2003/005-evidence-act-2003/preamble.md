@@ -1,0 +1,28 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+(No. 5 of 2003)
+
+I assent,
+
+(Signed): Anote Tong
+
+Beretitenti
+19/12/2003
+
+AN ACT TO CLARIFY AND DECLARE THE RULES CONCERNING THE
+
+ADMISSIBILITY OF EVIDENCE FROM WITNESSES AND TO EXPEDITE THE
+
+JUDICIAL CONSIDERATION OF CERTAIN DOCUMENTARY EVIDENCE
+
+Commencement:
+
+2003
+
+Made by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+PART I - PRELIMINARY
+
+Short Title
