@@ -1,0 +1,15 @@
+# Preamble
+
+Download original PDF
+
+### Government Borrowing and Guarantee Ordinance
+
+LAWS OF KIRIBATI REVISED EDITION 1980
+
+CHAPTER 39
+
+GOVERNMENT BORROWING AND GUARANTEE
+
+ARRANGEMENT OF SECTIONS
+
+Section
