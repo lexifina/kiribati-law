@@ -1,0 +1,19 @@
+# Preamble
+
+THE REPUBLIC OF KIRIBATI
+
+(No. 7 of 1990)
+
+I assent,
+
+(Sgd: I. T. Tabai)
+Beretitenti.
+26/12/90
+
+AN ACT TO AUTHORISE THE TRANSFER FROM CONSOLIDATED FUND OF THE NET WORTH OF THE KIRIBATI SHIPPING CORPORATION TO KIRIBATI SHIPPING COMPANY LTD; AND FOR CONNECTED PURPOSES
+
+Commencement: 1990
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title
