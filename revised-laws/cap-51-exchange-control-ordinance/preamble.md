@@ -1,0 +1,21 @@
+# Preamble
+
+Download original PDF
+
+### Exchange Control Ordinance
+
+[Rev. 1973]
+
+LAWS OF GILBERT ISLANDS
+
+CHAPTER 51
+
+EXCHANGE CONTROL
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I
+
+GOLD AND FOREIGN CURRENCY
