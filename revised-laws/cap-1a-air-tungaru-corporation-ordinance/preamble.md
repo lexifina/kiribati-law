@@ -1,0 +1,17 @@
+# Preamble
+
+Download original PDF
+
+### Air Tungaru Corporation Ordinance
+
+LAWS OF KIRIBATI REVISED EDITION 1979
+
+CHAPTER 1A
+
+AIR TUNGARU CORPORATION
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I PRELIMINARY
