@@ -1,0 +1,15 @@
+# Preamble
+
+Download original PDF
+
+### British Nationality (Offences and Fees) Ordinance
+
+LAWS OF THE GILBERT ISLANDS REVISED EDITION 1977
+
+CHAPTER 6
+
+BRITISH NATIONALITY (OFFENCES AND FEES) ORDINANCE
+
+ARRANGEMENT OF SECTIONS
+
+Section
