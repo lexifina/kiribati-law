@@ -1,0 +1,19 @@
+# Preamble
+
+/
+/'"'.
+\..
+REPUBLIC OF KIRIBATI
+(No.6 of2 004)
+I assent,
+jL~(
+Beretitenti /
+oIT/b7/2004
+A:N ACT TO AUTlWRISE SUPPLEMENTARY APPROPRIA TION OF
+MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT
+EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31
+DECEMBER 2004
+Commenceinent:
+2004
+MADE by the M<l1leaba m Maungatahll ar:iclassentecl"to by the BeretitentL
+Short t!t!e
