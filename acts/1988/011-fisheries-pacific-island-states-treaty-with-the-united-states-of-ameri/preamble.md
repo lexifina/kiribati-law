@@ -1,0 +1,20 @@
+# Preamble
+
+THE REPUBLIC OF KIRIBATI
+
+(No. 11 of 1988)
+
+I assent,
+
+I. Tabai
+Beretitenti.
+2/11/88
+
+AN ACT TO GIVE EFFECT TO THE TREATY ON FISHERIES BETWEEN THE GOVERNMENTS OF CERTAIN PACIFIC ISLAND STATES AND THE GOVERNMENT OF THE UNITED STATES OF AMERICA AND FOR CONNECTED PURPOSES
+
+Commencement:
+1988
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title
