@@ -1,0 +1,19 @@
+# Preamble
+
+Download original PDF
+
+### Co-operative Societies Ordinance
+
+LAWS OF THE GILBERT ISLANDS REVISED EDITION 1977
+
+CHAPTER 14
+
+CO-OPERATIVE SOCIETIES
+
+ARRANGEMENT OF SECTIONS
+
+PART I PRELIMINARY
+
+Section 1. Short title 2. Interpretation
+
+PART II REGISTRATION
