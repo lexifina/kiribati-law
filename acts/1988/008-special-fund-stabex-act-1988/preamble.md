@@ -1,0 +1,23 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+(No. 8 of 1988)
+
+I assent,
+
+I. Tabai
+
+Beretitenti
+
+9/9/88
+
+AN ACT TO ESTABLISH A SPECIAL FUND TO HELP STABILISE AND
+DIVERSIFY EXPORT EARNINGS OF KIRIBATI FROM COPRA AND
+OTHER PRIMARY PRODUCTS AND FOR CONNECTED PURPOSES
+
+Commencement:
+1988
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title
