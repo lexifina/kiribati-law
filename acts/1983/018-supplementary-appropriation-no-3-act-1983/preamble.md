@@ -1,0 +1,19 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+(No. 18 of 1983)
+
+I assent,
+
+(President I. Tabai)
+Beretitenti
+
+21/12/1983
+
+AN ACT TO AUTHORISE SUPPLEMENTARY APPROPRIATION OF MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31ST DECEMBER 1983
+
+Commencement: 21/12/1983
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short Title
