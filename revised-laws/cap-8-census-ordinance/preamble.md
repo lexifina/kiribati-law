@@ -1,0 +1,15 @@
+# Preamble
+
+Download original PDF
+
+### Census Ordinance
+
+LAWS OF THE GILBERT ISLANDS REVISED EDITION 1977
+
+CHAPTER 8
+
+CENSUS ORDINANCE
+
+ARRANGEMENT OF SECTIONS
+
+Section
