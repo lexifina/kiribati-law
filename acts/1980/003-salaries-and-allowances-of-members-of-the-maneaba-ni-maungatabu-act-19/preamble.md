@@ -1,0 +1,24 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+(No. 3 of 1980)
+__________
+
+SALARIES AND ALLOWANCES OF MEMBERS OF THE MANEABA NI MAUNGATABU ACT 1980
+
+I assent
+
+___________
+Beretitenti
+22 May, 1980
+
+AN ACT TO MAKE PROVISION FOR THE SALARIES,
+ALLOWANCES AND OTHER FINANCIAL PRIVILEGES OF
+THE MEMBERS OF THE MANEABA NI MAUNGATABU.
+
+Commencement: 1 August,
+1979.
+
+MADE by the Maneaba ni Maungatabu and assented by the Beretitenti.
+
+Short title.
