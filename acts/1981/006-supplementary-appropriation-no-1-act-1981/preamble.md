@@ -1,0 +1,19 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+(No. 6 of 1981)
+
+I assent,
+
+(President I. Tabai)
+Beretitenti
+
+15/12/1981
+
+AN ACT TO AUTHORISE SUPPLEMENTARY APPROPRIATION OF MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31ST DECEMBER 1981
+
+Commencement: 15/12/1981
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short Title
