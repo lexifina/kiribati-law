@@ -1,0 +1,19 @@
+# Preamble
+
+Download original PDF
+
+### Housing Corporation Ordinance
+
+LAWS OF KIRIBATI REVISED EDITION 1979
+
+CHAPTER 40A
+
+HOUSING CORPORATION ORDINANCE
+
+ARRANGEMENT OF SECTIONS
+
+Section
+
+PART I
+
+PRELIMINARY
