@@ -1,0 +1,6 @@
+# Public Utilities Ordinance
+
+- Source: Pacific Islands Legal Information Institute (PacLII) (copy) (copy: PacLII (copy) via Internet Archive 20241223013902), <https://web.archive.org/web/20241223013902id_/http://www.paclii.org/ki/legis/consol_act/puo246/index.html>
+- Date: 1977-09-01 (Commencement printed on the revised text: 'Commencement: 1st September 1977'. The page states the Revised Edition only as a year (1977), with no day, so the text is dated by that commencement and not by the edition.)
+- Text layer: html
+- Units: 35
