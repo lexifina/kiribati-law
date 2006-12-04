@@ -1,0 +1,21 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+SUPPLEMENTARY APPROPRIATION (NO. 2) ACT
+(No. 9 of 2006)
+
+I assent,
+
+Beretitenti
+Assented 04/12/2006
+
+AN ACT TO AUTHORISE APPROPRIATION OF MONIES OUT OF THE CONSOLIDATED FUND
+FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31 DECEMBER 2006
+
+Commencement:
+2006
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title and commencement
