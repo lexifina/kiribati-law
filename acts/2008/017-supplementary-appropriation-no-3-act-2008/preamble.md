@@ -1,0 +1,19 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+SUPPLEMENTARY APPROPRIATION (No. 3) ACT 2008
+(No. 17 of 2008)
+
+I assent,
+
+Beretitenti
+Assented: 18th December 2008
+
+AN ACT TO AUTHORISE SUPPLEMENTARY APPROPRIATION OF MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31 DECEMBER 2008
+
+Commencement:
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title:
