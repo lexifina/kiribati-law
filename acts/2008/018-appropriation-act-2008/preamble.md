@@ -1,0 +1,21 @@
+REPUBLIC OF KIRIBATI
+
+(No. 18 of 2008)
+
+1 assent,
+
+—
+
+A Dro roid on 008
+
+AN ACT TO AUTHORISE APPROPRIATION OF MONIES OUT OF THE
+
+CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE
+
+OF THE YEAR ENDING 31 DECEMBER 2009
+
+Commencement: :
+
+2009
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti. |
