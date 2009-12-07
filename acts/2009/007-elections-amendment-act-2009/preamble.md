@@ -1,0 +1,17 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+
+ELECTIONS (AMENDMENT) ACT 2009
+(No. 7 of 2009)
+
+I assent,
+
+Beretitenti
+Assented: 7th December 2009
+
+AN ACT TO AMEND THE ELECTIONS ORDINANCE (29B) TO MINIMISE THE ABUSE OF CUSTOM AS A DEFENCE TO ELECTION OFFENCES AND FOR CONNECTED PURPOSES
+
+Commencement:
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti
