@@ -1,0 +1,18 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+(No. 1 of 2012)
+
+I assent,
+
+Beretitenti
+Assented: 30th April 2012
+
+AN ACT TO AUTHORISE SUPPLEMENTARY APPROPRIATION OF MONIES OUT OF THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR THE SERVICE OF THE YEAR ENDING 31 DECEMBER 2011
+
+Commencement:
+2012
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title
