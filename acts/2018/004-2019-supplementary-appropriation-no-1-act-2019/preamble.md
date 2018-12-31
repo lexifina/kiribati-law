@@ -1,0 +1,20 @@
+# Preamble
+
+REPUBLIC OF KIRIBATI
+(No.4 of 2019)
+2 assent,
+: \ Beretitenti
+is | 4 | 2019
+_ ANACT .
+entitled
+Ve
+AN ACT TO AUTHORISE SUPPLEMENTARY APPROPRIATION OF MONIES
+OUT OF THE CONSOLIDATED FUND FOR RECURRENT EXPENDITURE FOR
+THE SERVICE OF THE YEAR ENDING 31 DECEMBER 2018 AND 31 DECEMBER
+2019 (NUMBER 1)
+Commencement:
+2019
+
+MADE by the Maneaba ni Maungatabu and assented to by the Beretitenti.
+
+Short title:
