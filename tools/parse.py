@@ -86,6 +86,6 @@ corpus = {
  'decisions': ['Only the Constitution as made (Schedule to the Order, in force 12 July 1979) is built; it is the only official text found online. The Kiribati government site and PacLII were not used (PacLII robots.txt disallows AI crawlers).',
    'Schedule 1 (oaths and affirmations) is published only as images, so it is left out (no OCR). Part headings inside chapters are left out; chapter titles are kept.',
    'Order date 26 June 1979 and publication date 4 July 1979 are from the legislation.gov.uk metadata; the Constitution took effect at independence on 12 July 1979.'],
- 'ai_use': ['Claude Code wrote the parser; it did not write or alter any legal text.']}
+ 'ai_use': ['An AI model wrote the parser; it did not write or alter any legal text.']}
 (here / 'corpus.json').write_text(json.dumps(corpus, ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
 print(len(units), list(units)[:5])
